@@ -1,0 +1,7 @@
+whisper
+transformers
+fastapi
+uvicorn
+torch
+python-multipart
+argparse

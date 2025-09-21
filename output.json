@@ -1,0 +1,5 @@
+{
+  "name": "Automated Meeting Minutes Generation",
+  "description": "This project is an automated minutes of meeting (MoM) generator that uses OpenAI Whisper for audio transcription and T5 transformer for summarization.",
+  "type": "audio"
+}

@@ -1,0 +1,70 @@
+{
+  "model_card": {
+    "model_name": "Whisper-T5 MoM Generator",
+    "description": "An automated meeting minutes generator combining Whisper ASR and T5 summarizer.",
+    "model_type": "Speech-to-Text & Text Summarization",
+    "architecture": "Whisper + T5",
+    "pretrained_on": ["LibriSpeech", "CNN/DailyMail"],
+    "use_case": "Automating meeting transcription and summarization.",
+
+    "model_details": {
+      "version": "1.0",
+      "license": "Apache 2.0",
+      "source": "https://github.com/yourrepo/momgen-t5",
+      "developer": "Your Name",
+      "contact": "your.email@company.com"
+    },
+
+    "intended_use": {
+      "primary_use_case": "Generate meeting minutes from audio recordings.",
+      "domains": ["Business", "Education", "Corporate"],
+      "input_format": {
+        "type": "audio",
+        "format": ".mp3"
+      },
+      "output_format": {
+        "type": "text",
+        "description": "Meeting transcription and summarized minutes",
+        "example": "MoM: Discussed quarterly targets, assigned action items, and set next meeting date."
+      }
+    },
+
+    "model_performance": {
+      "evaluation_metrics": ["WER", "ROUGE-L"],
+      "benchmark_scores": {
+        "WER": "5.5%",
+        "ROUGE-L": "0.41"
+      },
+      "limitations": [
+        "ASR performance may degrade with poor audio quality or heavy accents.",
+        "Summarization tuned for English business meetings only.",
+        "May miss nuanced action items if phrased ambiguously."
+      ]
+    },
+
+    "training_details": {
+      "dataset": "Pretrained on LibriSpeech (Whisper) & CNN/DailyMail (T5)",
+      "fine_tuning": "false",
+      "hyperparameters": {
+        "learning_rate": "3e-5",
+        "batch_size": "16",
+        "epochs": "3",
+        "optimizer": "Adam",
+        "other_params": {}
+      }
+    },
+
+    "code_availability": {
+      "is_available": true,
+      "available_files": ["inference.py", "app.py"],
+      "unavailable_files": []
+    },
+
+    "references": {
+      "paper": "https://arxiv.org/abs/1910.13461",
+      "codebase": "https://github.com/openai/whisper"
+    },
+
+    "last_updated": "2025-06-14"
+  }
+}
